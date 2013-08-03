@@ -11,10 +11,10 @@ Short description of the utils:
 |Simple util for copying folders.
 |-
 |delcache
-|Deletes IE cache.
+|Deletes IE cache. Useful to run as a custom build action when compiling web code to make sure you get a fresh IE session without cookies.
 |-
 |detfs
-|Removes TFS bindings from project files.
+|Removes TFS bindings from project files. This should be what VS does when choosing to unbind a project, but this util can operate on a whole folder tree with multiple projects.
 |-
 |du
 |As the classic unix du command, but this version was developed long before the un*x version became useful. Version 1.0 of my util was written for Solaris in 1995, although the platform agnostic code has now been removed.
@@ -23,7 +23,7 @@ Short description of the utils:
 |Multi grep. A simple string finding util which can search for multiple strings at the same time.
 |-
 |showargs
-|Shows windows command line parameters.
+|Shows windows command line parameters. Useful when troubleshooting quoted parameters in script files.
 |-
 |SQLUtil
 |Runs sql commands. Using ado.net.
