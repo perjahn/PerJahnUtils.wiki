@@ -1,1 +1,1 @@
-This is a collection of small utils, developed through the last 15 years.
+This is a collection of small utils, developed through the last 15 years in my spare time.
