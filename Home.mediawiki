@@ -11,7 +11,7 @@ Short description of the utils:
 |Simple util for copying folders.
 |-
 |delcache
-|Deletes IE cache. Useful to run as a custom build action when compiling web code to make sure you get a fresh IE session without cookies.
+|Deletes IE cache. Useful to run as a custom build action when compiling web code to make sure you get a fresh IE session without cookies when debugging.
 |-
 |detfs
 |Removes TFS bindings from project files. This should be what VS does when choosing to unbind a project, but this util can operate on a whole folder tree with multiple projects.
