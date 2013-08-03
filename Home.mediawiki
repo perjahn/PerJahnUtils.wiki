@@ -23,7 +23,7 @@ Short description of the utils:
 |Multi grep. A simple string finding util which can search for multiple strings at the same time.
 |-
 |showargs
-|Shows windows command line parameters. Useful when troubleshooting quoted parameters in script files.
+|Shows windows command line parameters. Useful when troubleshooting quoted parameters in script files, and to get insight into the argument parser which VS embed in C/C++ programs.
 |-
 |SQLUtil
 |Runs sql commands. Using ado.net.
