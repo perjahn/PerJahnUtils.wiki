@@ -1,3 +1,3 @@
-This is a collection of small utils, developed through the last 15 years in my spare time.
+This is a collection of small utilities, developed through the last 15 years in my spare time.
 
 If you find them useful, I would appreciate feedback.
