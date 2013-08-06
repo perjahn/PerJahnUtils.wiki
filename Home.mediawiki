@@ -26,7 +26,7 @@ Short description of the utils:
 |Shows windows command line parameters. Useful when troubleshooting quoted parameters in script files, and to get insight into the argument parser which VS embed in C/C++ programs.
 |-
 |SQLUtil
-|Runs sql commands. Using ado.net. Contains no magic features or abstraction layers, thus useful for testing a database through raw ado.net api.
+|Runs sql commands using ado.net. Contains no magic features or abstraction layers, thus useful for testing a database through raw ado.net api.
 |-
 |TrimEnd
 |Removes trailing text in a file.
