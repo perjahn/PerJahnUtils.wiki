@@ -8,7 +8,7 @@ Short description of the utils:
 
 {|
 |copysync
-|Simple util for copying folders.
+|Simple util for copying folders, replacing files depending on file name without path. This util is useful when you need to patch a large, deep folder structure with a few new files and cannot be bothered to manually locate every file in the target directory.
 |-
 |delcache
 |Deletes IE cache. Useful to run as a custom build action when compiling web code to make sure you get a fresh IE session without cookies when debugging.
