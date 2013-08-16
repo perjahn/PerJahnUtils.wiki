@@ -23,7 +23,7 @@ Short description of the utils:
 |Removes TFS bindings from project files. This should be what VS does when choosing to unbind a project, but this util can operate on a whole folder tree with multiple projects.
 |-
 |du
-|As the classic unix du command, but this version was developed long before the un*x version became useful. Version 1.0 of my util was written for Solaris in 1995, although the platform agnostic code has now been removed.
+|As the [http://en.wikipedia.org/wiki/Du_%28Unix%29 classic unix du command], but this version was developed long before the un*x version became useful. Version 1.0 of my util was written for Solaris in 1995, although the platform agnostic code has now been removed.
 |-
 |mgrep
 |Multi grep. A simple string finding util which can search for multiple strings at the same time.
@@ -33,6 +33,9 @@ Short description of the utils:
 |-
 |SQLUtil
 |Runs sql commands using ado.net. Contains no magic features or abstraction layers, thus useful for testing a database through raw ado.net api.
+|-
+|tail
+|As the [http://en.wikipedia.org/wiki/Tail_%28Unix%29 classic unix tail command], but this is a simple windows program with one textbox.
 |-
 |TrimEnd
 |Removes trailing text in a file.
