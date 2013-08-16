@@ -35,7 +35,7 @@ Short description of the utils:
 |Runs sql commands using ado.net. Contains no magic features or abstraction layers, thus useful for testing a database through raw ado.net api.
 |-
 |tail
-|As the [http://en.wikipedia.org/wiki/Tail_%28Unix%29 classic unix tail command], but this is a simple windows program with one textbox.
+|As the [http://en.wikipedia.org/wiki/Tail_%28Unix%29 classic unix tail command], but this is a simple windows program with one textbox which displays the appended content.
 |-
 |TrimEnd
 |Removes trailing text in a file.
