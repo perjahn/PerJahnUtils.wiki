@@ -35,7 +35,7 @@ Short description of the utils:
 |Runs sql commands using ado.net. Contains no magic features or abstraction layers, thus useful for testing a database through raw ado.net api.
 |-
 |tail
-|As the [http://en.wikipedia.org/wiki/Tail_%28Unix%29 classic unix tail command], but this is a simple windows program with one textbox which displays the appended file content.
+|As the [http://en.wikipedia.org/wiki/Tail_%28Unix%29 classic unix tail command], but this is a simple windows program with one textbox which displays the appended file content. Useful for monitoring log files, yeah, before Vista that is. In the same way as DOS did, Vista and later Windows OS doesn't update last-write time when applications call write(), only when applications calls close().
 |-
 |TrimEnd
 |Removes trailing text in a file.
